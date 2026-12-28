@@ -163,3 +163,7 @@ button.btn { border: 0; font: inherit; font-weight: 700; cursor: pointer; }
   .top nav { gap: 16px; }
   .top nav a[href="#about"] { display: none; }
 }
+
+.custom-offer { margin-top: 40px; padding: 28px; border: 1px solid var(--line); border-radius: 16px; background: #fff; }
+.custom-offer h2 { margin-top: 0; }
+.custom-offer .btn { margin-top: 6px; }
