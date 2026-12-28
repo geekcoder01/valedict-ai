@@ -20,7 +20,7 @@ const STORE = {
       price: {
         // Make two Razorpay PAYMENT PAGES (not Payment Links, which work for one buyer only)
         // and paste their URLs here. Until then the button shows a "checkout opens soon" note.
-        INR: { amount: 499, link: "https://rzp.io/rzp/YOUR-INR-LINK" },
+        INR: { amount: 499, link: "https://rzp.io/rzp/meetcoach-inr" },
         USD: { amount: 19,  link: "https://rzp.io/rzp/YOUR-USD-LINK" }
       }
     }
