@@ -2,7 +2,7 @@
    Valedict AI store settings: the only file you need to edit.
    ========================================================= */
 const STORE = {
-  contactEmail: "",   // e.g. "help@valedict.ai". Empty = email lines say "coming soon".
+  contactEmail: "snorlaxmc01@gmail.com",
 
   // One entry per product. Add more objects to sell more tools.
   products: [
